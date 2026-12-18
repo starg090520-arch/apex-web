@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>APEX 책장</title>
+<link rel="preload" href="../../fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css?v=e5fad9a2b709">
+<script defer src="app.js?v=366aaa55b645"></script>
+</head>
+<body>
+<form class="sheet" id="bookForm">
+<div class="bar"><h2 id="bookHeading">책 추가</h2><button class="icon" id="dismiss" aria-label="닫기" type="button">×</button></div>
+<label>과목<select id="subject"></select></label>
+<label>책 이름<input id="title" placeholder="예: 개념원리 미적분" required></label>
+<div class="mode" style="display:grid;grid-template-columns:1fr 1fr" aria-label="학습 범위 설정">
+<button type="button" id="pagesMode">책 페이지</button><button type="button" id="themeMode">단원·테마</button>
+</div>
+<label id="pageRow">총 페이지 수<input id="pages" type="number" min="1" required inputmode="numeric" placeholder="예: 240"></label>
+<section id="outline" hidden>
+<div id="chapters"></div>
+<button type="button" class="secondary" id="addChapter">+ 대단원 추가</button>
+</section>
+<p id="error" hidden class="error" role="alert"></p>
+<footer><button class="danger" id="remove" type="button" hidden>책 삭제</button><button class="primary">저장</button></footer>
+</form>
+<dialog id="confirmDelete">
+<div class="sheet"><h2>책을 삭제할까요?</h2><p>이미 저장한 일정은 그대로 남아요.</p>
+<div class="flex"><button id="cancel" class="secondary">취소</button><button id="delete" class="danger">삭제</button></div></div>
+</dialog>
+</body></html>

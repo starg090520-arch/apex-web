@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f2f4f6">
+<title>APEX 퀴즈</title>
+<link rel="preload" href="../fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../apex_logo.png">
+<link rel="stylesheet" href="app.css?v=e1e3af1687fc">
+<script defer src="app.js?v=5ab7dc516b52"></script>
+</head>
+<body>
+<header class="site-header">
+<div class="wordmark"><img src="../apex_logo.png" width="40" height="40" alt=""><span>APEX</span></div>
+</header>
+<main>
+<p id="save-status" role="status" hidden>이 브라우저에 기록을 저장할 수 없어요.</p>
+<section id="screen" aria-label="퀴즈"></section>
+</main>
+<footer class="quiz-footer">
+<a id="back" hidden class="back-button" href="../" aria-label="뒤로 가기">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+<path d="m15 5-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<span>뒤로 가기</span>
+</a>
+<button id="home" hidden>퀴즈 홈</button>
+</footer>
+</body>
+</html>
